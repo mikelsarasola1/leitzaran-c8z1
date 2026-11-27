@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+dashboard_leitzaran.html
+datos_historicos/dataset_maestro_leitzaran.csv
+datos_historicos/meteo_historica_openmeteo_cache.parquet
+historial_predicciones/cron_ejecuciones.log
+historial_predicciones/lluvia_4_laderas_72h.csv
+.DS_Store
+Thumbs.db
