@@ -1,0 +1,41 @@
+name: Predicción y Auditoría Diaria Leitzaran C8Z1
+
+on:
+  schedule:
+    # 07:00 UTC (08:00 invierno / 09:00 verano en Euskadi) y 19:00 UTC (20:00 / 21:00)
+    - cron: "0 7,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar-leitzaran:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update && sudo apt-get install -y libgomp1
+          pip install -r requirements.txt
+
+      - name: Ejecutar predicción 72h (DFG C8Z1 + 5 proveedores) y auditoría al 95%
+        run: |
+          python predecir_hoy.py
+          python auditar_errores.py --sincronizar-dfg
+
+      - name: Guardar resultados e informe actualizado en GitHub
+        run: |
+          git config user.name "Leitzaran C8Z1 Bot"
+          git config user.email "bot@leitzaran-c8z1.local"
+          git add historial_predicciones/
+          git diff --staged --quiet || git commit -m "chore: actualización diaria C8Z1 y auditoría $(date +'%Y-%m-%d %H:%M UTC')"
+          git push
