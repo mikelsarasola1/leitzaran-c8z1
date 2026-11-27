@@ -1,0 +1,168 @@
+{
+  "algoritmo": "LightGBM",
+  "fecha_entrenamiento": "2026-11-26T00:25:26",
+  "fuente_datos": "C8Z1_diario_real_DFG+OpenMeteo_horario_real",
+  "n_horas_entrenamiento": 67560,
+  "rango_fechas": [
+    "2018-01-16 00:00:00",
+    "2025-09-30 23:00:00"
+  ],
+  "metricas_cv_1h": {
+    "mae_m3s": 0.0354,
+    "rmse_m3s": 0.1464,
+    "nse": 0.9996,
+    "acierto_10m3s_pct": 99.86,
+    "f1_10m3s_pct": 99.2
+  },
+  "folds_cv_1h": [
+    {
+      "mae_m3s": 0.0359,
+      "rmse_m3s": 0.1213,
+      "r2": 0.9996,
+      "nse": 0.9996,
+      "acierto_10m3s_pct": 99.8,
+      "precision_10m3s_pct": 98.84,
+      "recall_10m3s_pct": 99.03,
+      "f1_10m3s_pct": 98.94,
+      "n_muestras": 11260,
+      "positivos_reales_10m3s": 1032,
+      "fold": 1
+    },
+    {
+      "mae_m3s": 0.0259,
+      "rmse_m3s": 0.0842,
+      "r2": 0.9997,
+      "nse": 0.9997,
+      "acierto_10m3s_pct": 99.86,
+      "precision_10m3s_pct": 99.62,
+      "recall_10m3s_pct": 98.36,
+      "f1_10m3s_pct": 98.98,
+      "n_muestras": 11260,
+      "positivos_reales_10m3s": 793,
+      "fold": 2
+    },
+    {
+      "mae_m3s": 0.0494,
+      "rmse_m3s": 0.2943,
+      "r2": 0.9992,
+      "nse": 0.9992,
+      "acierto_10m3s_pct": 99.88,
+      "precision_10m3s_pct": 99.39,
+      "recall_10m3s_pct": 99.47,
+      "f1_10m3s_pct": 99.43,
+      "n_muestras": 11260,
+      "positivos_reales_10m3s": 1138,
+      "fold": 3
+    },
+    {
+      "mae_m3s": 0.0372,
+      "rmse_m3s": 0.1277,
+      "r2": 0.9997,
+      "nse": 0.9997,
+      "acierto_10m3s_pct": 99.87,
+      "precision_10m3s_pct": 99.62,
+      "recall_10m3s_pct": 99.24,
+      "f1_10m3s_pct": 99.43,
+      "n_muestras": 11260,
+      "positivos_reales_10m3s": 1317,
+      "fold": 4
+    },
+    {
+      "mae_m3s": 0.0288,
+      "rmse_m3s": 0.1047,
+      "r2": 0.9997,
+      "nse": 0.9997,
+      "acierto_10m3s_pct": 99.88,
+      "precision_10m3s_pct": 99.3,
+      "recall_10m3s_pct": 99.18,
+      "f1_10m3s_pct": 99.24,
+      "n_muestras": 11260,
+      "positivos_reales_10m3s": 858,
+      "fold": 5
+    }
+  ],
+  "metricas_rollout": {
+    "global_1_72h": {
+      "mae_m3s": 0.9937,
+      "rmse_m3s": 2.2101,
+      "r2": 0.8278,
+      "nse": 0.8278,
+      "acierto_10m3s_pct": 96.46,
+      "precision_10m3s_pct": 77.79,
+      "recall_10m3s_pct": 79.12,
+      "f1_10m3s_pct": 78.45,
+      "n_muestras": 8640,
+      "positivos_reales_10m3s": 704
+    },
+    "+6h": {
+      "mae_m3s": 0.3429,
+      "rmse_m3s": 1.3126,
+      "r2": 0.9659,
+      "nse": 0.9659,
+      "acierto_10m3s_pct": 99.17,
+      "precision_10m3s_pct": 90.0,
+      "recall_10m3s_pct": 100.0,
+      "f1_10m3s_pct": 94.74,
+      "n_muestras": 120,
+      "positivos_reales_10m3s": 9
+    },
+    "+24h": {
+      "mae_m3s": 0.9926,
+      "rmse_m3s": 2.3007,
+      "r2": 0.8491,
+      "nse": 0.8491,
+      "acierto_10m3s_pct": 97.5,
+      "precision_10m3s_pct": 90.91,
+      "recall_10m3s_pct": 83.33,
+      "f1_10m3s_pct": 86.96,
+      "n_muestras": 120,
+      "positivos_reales_10m3s": 12
+    },
+    "+48h": {
+      "mae_m3s": 1.0155,
+      "rmse_m3s": 1.7182,
+      "r2": 0.776,
+      "nse": 0.776,
+      "acierto_10m3s_pct": 95.83,
+      "precision_10m3s_pct": 66.67,
+      "recall_10m3s_pct": 75.0,
+      "f1_10m3s_pct": 70.59,
+      "n_muestras": 120,
+      "positivos_reales_10m3s": 8
+    },
+    "+72h": {
+      "mae_m3s": 1.8747,
+      "rmse_m3s": 3.9491,
+      "r2": 0.7773,
+      "nse": 0.7773,
+      "acierto_10m3s_pct": 93.33,
+      "precision_10m3s_pct": 61.54,
+      "recall_10m3s_pct": 72.73,
+      "f1_10m3s_pct": 66.67,
+      "n_muestras": 120,
+      "positivos_reales_10m3s": 11
+    }
+  },
+  "top_feature_importances_pct": {
+    "dQ_1h": 10.16,
+    "hora_sin": 3.74,
+    "caudal_lag_3h": 3.64,
+    "lluvia_acum_12h": 3.63,
+    "hora_cos": 3.45,
+    "lluvia_ef_lag_6h": 2.99,
+    "ratio_Q_1h_6h": 2.66,
+    "dQ_3h": 2.64,
+    "lluvia_ef_lag_5h": 2.54,
+    "doy_sin": 2.44,
+    "ratio_Q_1h_24h": 2.42,
+    "caudal_lag_12h": 2.41,
+    "saturacion_3d_mm": 2.39,
+    "lluvia_ef_lag_12h": 2.31,
+    "dQ_6h": 2.28,
+    "caudal_lag_1h": 2.21,
+    "caudal_lag_6h": 2.14,
+    "doy_cos": 2.12,
+    "lluvia_ef_lag_3h": 2.05,
+    "lluvia_acum_24h": 2.0
+  }
+}

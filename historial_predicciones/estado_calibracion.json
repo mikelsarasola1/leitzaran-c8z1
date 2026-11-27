@@ -1,0 +1,15 @@
+{
+  "actualizado_en": "2026-11-27T10:19:42",
+  "n_pares_auditados": 37,
+  "factor_global": 0.8244,
+  "factor_nnw": 0.8,
+  "factor_otro_viento": 0.8875,
+  "factor_saturado": 0.8287,
+  "factor_seco": 1.0,
+  "sesgo_medio_raw_m3s": -4.806,
+  "mae_raw_m3s": 4.806,
+  "mae_calibrado_m3s": 4.58,
+  "rmse_calibrado_m3s": 6.742,
+  "acierto_10m3s_raw_pct": 81.08,
+  "acierto_10m3s_calibrado_pct": 86.49
+}

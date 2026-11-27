@@ -1,0 +1,3 @@
+fecha,n_horas,pico_real_m3s,pico_pred_m3s,error_pico_m3s,desfase_pico_h,mae_dia_m3s,acierto_10m3s_pct,veredicto,clasificacion_kayak,pct_error_meteo_dia,causa_raiz,mejor_proveedor,peor_proveedor,pluv_real_c8z1_mm
+2026-11-27,10,9.47,12.92,3.45,0.0,1.78,60.0,FRACASO,Falsa Alarma (FP),40.7,Error hidrológico: respuesta de cuenca sobrestimó el pico en +3.5 m³/s.,AROME HD,ECMWF,0.2
+2026-11-26,16,28.02,41.46,13.44,2.0,9.24,100.0,ACEPTABLE,Acierto Navegable (TP),85.0,Error meteo (85%): la lluvia prevista sobrestimó la crecida (peor: AROME HD).,MET Norway,AROME HD,
